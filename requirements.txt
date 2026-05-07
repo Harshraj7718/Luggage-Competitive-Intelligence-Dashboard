@@ -1,0 +1,7 @@
+pandas
+numpy
+streamlit
+plotly
+playwright
+textblob
+scikit-learn
